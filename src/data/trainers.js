@@ -1,0 +1,32 @@
+export const trainers = [
+  {
+    id: 1,
+    name: "Kavitha Subramaniam",
+    title: "Founder & Senior Yoga Instructor",
+    experience: "22 Years",
+    image: "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&q=80",
+    certifications: ["RYT-500 Yoga Alliance", "Yoga Therapy Certificate — SVYASA", "Pre-natal Yoga Certification"],
+    specializations: ["Hatha Yoga", "Meditation & Yoga Nidra", "Senior Citizen Yoga", "Women's Wellness"],
+    bio: "Kavitha began her yoga journey at 14 under the mentorship of her grandmother in Mysore. After two decades of practice and study at premier institutions including the Sivananda Vedanta Academy, she founded Mokshaa with a singular vision: to make authentic yoga accessible to everyone in Chennai. Her classes are known for their meditative depth, precise alignment cues, and profound warmth.",
+  },
+  {
+    id: 2,
+    name: "Arjun Krishnamurthy",
+    title: "Senior Yoga Instructor & Therapist",
+    experience: "15 Years",
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&q=80",
+    certifications: ["RYT-500 Yoga Alliance", "Yoga Therapy Diploma — Krishnamacharya Yoga Mandiram", "Sports Yoga Certification"],
+    specializations: ["Power Yoga & Ashtanga", "Pranayama", "Therapeutic Yoga", "Weight Management"],
+    bio: "Arjun spent five years as a national-level swimmer before discovering yoga as his path to holistic health. His background in sports science combined with rigorous yoga training at Krishnamacharya Yoga Mandiram in Chennai gives him a uniquely grounded, body-intelligent teaching style. He holds advanced certifications in yoga therapy, making him the go-to instructor for students with injuries and chronic conditions.",
+  },
+  {
+    id: 3,
+    name: "Deepa Ramachandran",
+    title: "Yoga Instructor — Pre-natal & Kids",
+    experience: "10 Years",
+    image: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&q=80",
+    certifications: ["RYT-200 Yoga Alliance", "Pre-natal & Post-natal Yoga — Birth Arts International", "Children's Yoga Teacher Training — Rainbow Kids Yoga"],
+    specializations: ["Pregnancy Yoga", "Kids Yoga", "Restorative Yoga", "New Mother Wellness"],
+    bio: "Deepa discovered the transformative power of yoga during her own pregnancy and has since devoted her career to supporting mothers and children. Her pre-natal classes are celebrated across Chennai for their safety, warmth, and community spirit. With kids, she brings an irresistible playfulness that makes every session an adventure — and builds habits that last a lifetime.",
+  },
+];
